@@ -1,3 +1,3 @@
-* [Quick Start][home]
-* [Compile the Agent][/evilsocket/shieldwall/wiki/Compile-the-Agent]
-* [Compile the API][/evilsocket/shieldwall/wiki/Compile-the-API]
+* [Quick Start][https://github.com/evilsocket/shieldwall/wiki/Quick-Start]
+* [Compile the Agent][https://github.com/evilsocket/shieldwall/wiki/Compile-the-Agent]
+* [Compile the API][https://github.com/evilsocket/shieldwall/wiki/Compile-the-API]
