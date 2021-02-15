@@ -7,3 +7,7 @@ Each rule is made of the following fields:
 * **Protocol**: for which protocol the rule will work.
 * **Ports**: single integer for a port, or comma separated list of ports, or port range in iptables format `START:END`.
 * **Expiration**: if set the rule will expire after the given interval and automatically deleted by the server.
+
+**Note in IPv6**
+
+By default configuration refers to the IPv4 version of the `iptables` executable. Even if IPv6 addresses are supported the rule won't have any effect unless you update the agent configuration with the path of `ip6tables` instead.
