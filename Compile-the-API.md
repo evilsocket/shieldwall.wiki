@@ -7,7 +7,11 @@ Edit both to your needs, the API requires a database that can be started with:
     cp database.example.env database.env
     docker-compose up
 
-One the database is running you can compile and start the API service:
+If you make changes to the frontend code, you need to run:
+
+    make frontend
+
+Once the database is running you can compile and start the API service:
 
     make api
 
