@@ -19,3 +19,5 @@ from github:
 
     sudo systemctl enable shieldwall-agent
     sudo service shieldwall-agent start    
+
+The agent will start polling the API with the period you configured (10 seconds by default) and you'll be able to [push rules to it from the web interface](https://github.com/evilsocket/shieldwall/wiki/Rules).
